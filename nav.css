@@ -75,6 +75,10 @@ background-image: url("skill.jpg");
   background: linear-gradient(135deg, #e4405f 0%, #fd1d1d 50%, #833ab4 100%);
 }
 
+.social-link.whatsapp {
+  background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+}
+
 .social-link.email {
   background: linear-gradient(135deg, #0072c6 0%, #00a0dc 100%);
 }

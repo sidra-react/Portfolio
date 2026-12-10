@@ -215,3 +215,9 @@ body {
   color: #f6e6e6;
   transform: scale(1.1);
 }
+/* Colours repeat for rows with more than five boxes */
+.soft-skill-box:nth-child(6) { background: linear-gradient(145deg, #e4816a, #C70039); animation-delay: 0.5s; }
+.soft-skill-box:nth-child(7) { background: linear-gradient(145deg, #33FF57, #17944b); animation-delay: 1s; }
+.soft-skill-box:nth-child(8) { background: linear-gradient(145deg, #3752c9, #52a2d8); animation-delay: 1.5s; }
+.soft-skill-box:nth-child(9) { background: linear-gradient(145deg, #f38200, #F1C40F); animation-delay: 2s; }
+.soft-skill-box:nth-child(10) { background: linear-gradient(145deg, #8E44AD, #c86ccd); animation-delay: 2.5s; }

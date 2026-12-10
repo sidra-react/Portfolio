@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects</title>
+  <title>Projects | Sidra Noor</title>
+  <meta name="description" content="Projects by Sidra Noor: a 3D jewellery store, a bag shop inventory app, a worker marketplace, a gift box builder, a booking website and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Sidra Noor">
+  <meta property="og:description" content="Projects by Sidra Noor: a 3D jewellery store, a bag shop inventory app, a worker marketplace, a gift box builder, a booking website and more.">
+  <meta property="og:image" content="https://portfolio-sidra-noors-projects.vercel.app/og-image.jpg">
+  <meta property="og:url" content="https://portfolio-sidra-noors-projects.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="virusb.png" type="image/png">
   <link rel="stylesheet" href="Projects.css">
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap">
@@ -15,10 +23,120 @@
     <div class="projects-container">
       <h1 class="projects-title">My Projects</h1>
       <div class="projects-content">
-        <!-- Mindmate Project -->
-        <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200" class="project-card">
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
           <div class="project-video-container">
-            <video class="project-video" autoplay muted loop>
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+              <source src="aurelia.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">Aur&eacute;lia &ndash; 3D Jewellery Store</h2>
+            <p class="project-tech">Technologies: React, Three.js (React Three Fiber), GSAP, Framer Motion, Vite</p>
+            <p class="project-description">A luxury jewellery store where rings, necklaces, earrings and bracelets are rendered in real-time 3D and animate as you scroll. Includes a full shop with categories, metal and gemstone options, a cart, checkout and order emails.</p>
+            <div class="project-links">
+              <a href="https://github.com/sidra-react/jwellery-store-3d-animated" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-video-container">
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+              <source src="mela.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">Mela &ndash; Community Events in Lahore</h2>
+            <p class="project-tech">Technologies: React, JavaScript, CSS</p>
+            <p class="project-description">An events app for Lahore where communities can post and join local events such as kite jams, cricket leagues and chess nights. People can discover events on cards and a map, filter by distance, budget and vibe, RSVP, follow communities and create their own event in a few steps.</p>
+            <div class="project-links">
+              <a href="https://sidra-react-mela.vercel.app/" target="_blank" rel="noopener" class="btn btn-success">Live Demo</a>
+              <a href="https://github.com/sidra-react/mela" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-video-container">
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+              <source src="bagbook.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">BagBook &ndash; Bag Shop Manager</h2>
+            <p class="project-tech">Technologies: React 19, TypeScript, Electron, IndexedDB, Excel (xlsx), jsPDF</p>
+            <p class="project-description">An inventory and sales app built for a client&rsquo;s bag shop. The owner can add and edit bags, update stock in one click, see low-stock alerts, record sales and print receipts. It works offline as a Windows desktop app and automatically keeps an Excel backup of every change.</p>
+            <div class="project-links">
+              <a href="https://github.com/sidra-react/bag-inventory-admin-portal" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-video-container">
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+              <source src="servico-app.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">Servico &ndash; Find Skilled Workers</h2>
+            <p class="project-tech">Technologies: Flutter, Python (FastAPI), SQLite, AI assistant (Groq)</p>
+            <p class="project-description">A marketplace that connects customers with electricians, plumbers, carpenters, painters and other workers. Customers can search by profession and city, use Smart Match to get ranked recommendations, view worker profiles and leave reviews. Includes worker registration, an AI assistant and an admin dashboard.</p>
+            <div class="project-links">
+              <a href="https://github.com/sidra-react/servico-web" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-image-container">
+            <img src="giftriza.jpg" alt="Giftriza &ndash; Custom Gift Boxes screenshot" class="project-image" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">Giftriza &ndash; Custom Gift Boxes</h2>
+            <p class="project-tech">Technologies: React 19, Vite, JavaScript, CSS</p>
+            <p class="project-description">An online gift shop with a build-your-own-box feature: pick a box, fill it with items, add a personal message and send it. Includes a product shop with categories, a cart drawer, delivery fee rules and checkout.</p>
+            <div class="project-links">
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-image-container">
+            <img src="quran-teacher.jpg" alt="Quran Teacher &ndash; Booking Website screenshot" class="project-image" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">Quran Teacher &ndash; Booking Website</h2>
+            <p class="project-tech">Technologies: HTML, CSS, JavaScript, 3D animation</p>
+            <p class="project-description">A website for an online Quran teacher with courses, guidance articles, certificates and reviews. Students can book a free trial class from the teacher&rsquo;s weekly schedule in their own time zone and confirm it over WhatsApp or email. (Demo content.)</p>
+            <div class="project-links">
+              <a href="https://github.com/sidra-react/quran-teacher" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-image-container">
+            <img src="readme-doctor.jpg" alt="README Doctor &ndash; Claude Skill screenshot" class="project-image" loading="lazy">
+          </div>
+          <div class="project-info">
+            <h2 class="project-title">README Doctor &ndash; Claude Skill</h2>
+            <p class="project-tech">Technologies: Python, Claude Code skill</p>
+            <p class="project-description">A tool that scores a GitHub README out of 100 against 11 checks and tells you exactly what to fix. It is a single Python file with no dependencies, can run in CI, and comes with a Claude skill that fixes the README for you.</p>
+            <div class="project-links">
+              <a href="https://github.com/sidra-react/claude-skill-readme-doctor" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mindmate Project -->
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
+          <div class="project-video-container">
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
               <source src="mindmate.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
@@ -26,7 +144,7 @@
           <div class="project-info">
             <h2 class="project-title">Mindmate</h2>
             <p class="project-tech">Technologies: React.js, Node.js, AI Recommendation System</p>
-            <p class="project-description">A mental health app that offers AI-powered recommendations and a chatbot for instant support. Users can track their mood and receive personalized content to improve their well-being collaborating with my team members.</p>
+            <p class="project-description">A mental health app that offers AI-powered recommendations and a chatbot for instant support. Users can track their mood and receive personalized content to improve their well-being. Built with my team members.</p>
             <div class="project-links">
               <a href="https://github.com/sidra-react/mindmate" target="_blank" class="btn btn-primary">GitHub</a>
             </div>
@@ -35,9 +153,9 @@
 
        
         <!-- News360 Project -->
-        <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600" class="project-card">
+        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
           <div class="project-video-container">
-            <video class="project-video" autoplay muted loop>
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
               <source src="News360.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
@@ -53,14 +171,14 @@
         </div>
 
         <!-- Bookstore Management System -->
-<div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800" class="project-card">
+<div data-aos="fade-up" data-aos-duration="1000" class="project-card">
   <div class="project-image-container">
-    <img src="bookstore.jpeg" alt="Bookstore Management System" class="project-image">
+    <img src="bookstore.jpeg" alt="Bookstore Management System" class="project-image" loading="lazy">
   </div>
   <div class="project-info">
     <h2 class="project-title">Bookstore Management System</h2>
     <p class="project-tech">Technologies: Full Stack Development</p>
-    <p class="project-description">A management system for bookstores to manage inventory, sales, and customer data. Features include a user-friendly dashboard, sales analytics, and inventory tracking collaborating with my team members.To see full website checkout my linkeDin post</p>
+    <p class="project-description">A management system for bookstores to manage inventory, sales, and customer data. Features include a user-friendly dashboard, sales analytics, and inventory tracking. Built with my team members. To see the full website, check out my LinkedIn post.</p>
     <div class="project-links">
       <a href="https://github.com/sidra-react/netbean-bookstore-management-system" target="_blank" class="btn btn-primary">GitHub</a>
       <a href="https://linkedin.com/feed/update/urn:li:activity:7221249072555278336/" target="_blank" class="btn btn-secondary">LinkedIn</a>
@@ -70,7 +188,7 @@
           <!-- Blog Website Project -->
           <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
             <div class="project-video-container">
-              <video class="project-video" autoplay muted loop>
+              <video class="project-video" autoplay muted loop playsinline preload="metadata">
                 <source src="blogweb.mp4" type="video/mp4">
                 Your browser does not support the video tag.
               </video>
@@ -87,17 +205,17 @@
   
         
          <!-- Game -->
-         <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" class="project-card">
+         <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
           <div class="project-video-container">
-            <video class="project-video" autoplay muted loop>
+            <video class="project-video" autoplay muted loop playsinline preload="metadata">
               <source src="flappybird.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
           <div class="project-info">
             <h2 class="project-title">Flight Frenzy Game</h2>
-            <p class="project-tech">Technologies:C#,Unity</p>
-            <p class="project-description">An addictive side-scrolling game where you guide a small bird through a series of obstacles. With simple controls, you tap the screen to make the bird flap its wings and navigate through gaps between pipes with my team members.</p>
+            <p class="project-tech">Technologies: C#, Unity</p>
+            <p class="project-description">An addictive side-scrolling game where you guide a small bird through a series of obstacles. With simple controls, you tap the screen to make the bird flap its wings and navigate through gaps between pipes. Built with my team members.</p>
             <div class="project-links">
               <a href="https://github.com/sidra-react/Flight-Frenzy-Game-unity" target="_blank" class="btn btn-primary">GitHub</a>
                     </div>

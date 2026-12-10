@@ -148,3 +148,37 @@ font: 3em sans-serif;
     font-size: 1rem;
   }
 }
+
+.cert-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cert-card {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+  font-size: 0.9rem;
+  transition: transform 0.3s ease;
+}
+
+.cert-card:hover {
+  color: #28a745;
+  text-decoration: none;
+  transform: translateY(-5px);
+}
+
+.cert-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: block;
+}
