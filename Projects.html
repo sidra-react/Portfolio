@@ -4,234 +4,434 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects | Sidra Noor</title>
-  <meta name="description" content="Projects by Sidra Noor: a 3D jewellery store, a bag shop inventory app, a worker marketplace, a gift box builder, a booking website and more.">
+  <meta name="description" content="Projects by Sidra Noor: a 3D jewellery store, a bag shop inventory app, a worker marketplace, a gift box builder, a Quran teacher&rsquo;s portfolio website and more.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects | Sidra Noor">
-  <meta property="og:description" content="Projects by Sidra Noor: a 3D jewellery store, a bag shop inventory app, a worker marketplace, a gift box builder, a booking website and more.">
+  <meta property="og:description" content="Projects by Sidra Noor: a 3D jewellery store, a bag shop inventory app, a worker marketplace, a gift box builder, a Quran teacher&rsquo;s portfolio website and more.">
   <meta property="og:image" content="https://portfolio-sidra-noors-projects.vercel.app/og-image.jpg">
   <meta property="og:url" content="https://portfolio-sidra-noors-projects.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="virusb.png" type="image/png">
-  <link rel="stylesheet" href="Projects.css">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="Projects.css">
+  <link rel="stylesheet" href="fx.css">
 </head>
 <body>
-  <div class="container-fluid">
-    <a href="index2.html" class="go-back-button"><strong>&#8592; Go Back</strong></a>
-    <div class="projects-container">
-      <h1 class="projects-title">My Projects</h1>
-      <div class="projects-content">
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <a href="index2.html" class="go-back-button"><span class="arrow">&#8592;</span> Go Back</a>
+
+  <main class="projects">
+
+    <header class="hero">
+      <p class="eyebrow">Sidra Noor</p>
+      <h1 class="projects-title" aria-label="My Projects"><span class="word">My</span> <span class="word accent">Projects</span></h1>
+      <p class="intro" id="intro">Online stores, AI tools, dashboards and apps I have built.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter" data-filter="apps" aria-pressed="false">Apps &amp; Tools</button>
+        <button type="button" class="filter" data-filter="games" aria-pressed="false">Games</button>
+      </div>
+    </header>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>Aur&eacute;lia</span><span>Mela</span><span>BagBook</span><span>Servico</span><span>Giftriza</span><span>Quran Teacher</span><span>README Doctor</span><span>Mindmate</span><span>News360</span><span>Bookstore</span><span>Blog Website</span><span>Flight Frenzy</span></div>
+    </div>
+
+    <ol class="project-list">
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="aurelia.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">01</span></p>
             <h2 class="project-title">Aur&eacute;lia &ndash; 3D Jewellery Store</h2>
-            <p class="project-tech">Technologies: React, Three.js (React Three Fiber), GSAP, Framer Motion, Vite</p>
+            <ul class="tech" aria-label="Technologies"><li>React</li><li>Three.js (React Three Fiber)</li><li>GSAP</li><li>Framer Motion</li><li>Vite</li></ul>
             <p class="project-description">A luxury jewellery store where rings, necklaces, earrings and bracelets are rendered in real-time 3D and animate as you scroll. Includes a full shop with categories, metal and gemstone options, a cart, checkout and order emails.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/jwellery-store-3d-animated" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://github.com/sidra-react/jwellery-store-3d-animated" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="mela.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">02</span></p>
             <h2 class="project-title">Mela &ndash; Community Events in Lahore</h2>
-            <p class="project-tech">Technologies: React, JavaScript, CSS</p>
+            <ul class="tech" aria-label="Technologies"><li>React</li><li>JavaScript</li><li>CSS</li></ul>
             <p class="project-description">An events app for Lahore where communities can post and join local events such as kite jams, cricket leagues and chess nights. People can discover events on cards and a map, filter by distance, budget and vibe, RSVP, follow communities and create their own event in a few steps.</p>
-            <div class="project-links">
-              <a href="https://sidra-react-mela.vercel.app/" target="_blank" rel="noopener" class="btn btn-success">Live Demo</a>
-              <a href="https://github.com/sidra-react/mela" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://sidra-react-mela.vercel.app/" target="_blank" rel="noopener" class="btn primary">Live Demo <span class="arrow">&#8599;</span></a>
+              <a href="https://github.com/sidra-react/mela" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+      <li class="project" data-cats="apps" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="bagbook.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">03</span></p>
             <h2 class="project-title">BagBook &ndash; Bag Shop Manager</h2>
-            <p class="project-tech">Technologies: React 19, TypeScript, Electron, IndexedDB, Excel (xlsx), jsPDF</p>
+            <ul class="tech" aria-label="Technologies"><li>React 19</li><li>TypeScript</li><li>Electron</li><li>IndexedDB</li><li>Excel (xlsx)</li><li>jsPDF</li></ul>
             <p class="project-description">An inventory and sales app built for a client&rsquo;s bag shop. The owner can add and edit bags, update stock in one click, see low-stock alerts, record sales and print receipts. It works offline as a Windows desktop app and automatically keeps an Excel backup of every change.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/bag-inventory-admin-portal" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://github.com/sidra-react/bag-inventory-admin-portal" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+      <li class="project" data-cats="apps ai" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="servico-app.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">04</span><span class="badge-ai">AI</span></p>
             <h2 class="project-title">Servico &ndash; Find Skilled Workers</h2>
-            <p class="project-tech">Technologies: Flutter, Python (FastAPI), SQLite, AI assistant (Groq)</p>
+            <ul class="tech" aria-label="Technologies"><li>Flutter</li><li>Python (FastAPI)</li><li>SQLite</li><li>AI assistant (Groq)</li></ul>
             <p class="project-description">A marketplace that connects customers with electricians, plumbers, carpenters, painters and other workers. Customers can search by profession and city, use Smart Match to get ranked recommendations, view worker profiles and leave reviews. Includes worker registration, an AI assistant and an admin dashboard.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/servico-web" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://github.com/sidra-react/servico-web" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-image-container">
-            <img src="giftriza.jpg" alt="Giftriza &ndash; Custom Gift Boxes screenshot" class="project-image" loading="lazy">
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="giftriza.jpg" alt="Giftriza &ndash; Custom Gift Boxes screenshot" loading="lazy">
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">05</span></p>
             <h2 class="project-title">Giftriza &ndash; Custom Gift Boxes</h2>
-            <p class="project-tech">Technologies: React 19, Vite, JavaScript, CSS</p>
+            <ul class="tech" aria-label="Technologies"><li>React 19</li><li>Vite</li><li>JavaScript</li><li>CSS</li></ul>
             <p class="project-description">An online gift shop with a build-your-own-box feature: pick a box, fill it with items, add a personal message and send it. Includes a product shop with categories, a cart drawer, delivery fee rules and checkout.</p>
-            <div class="project-links">
+          </div>
+        </article>
+      </li>
+
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="quran-teacher.jpg" alt="Quran Teacher &ndash; Portfolio Website screenshot" loading="lazy">
+          </div>
+          <div class="info">
+            <p class="meta"><span class="pnum">06</span></p>
+            <h2 class="project-title">Quran Teacher &ndash; Portfolio Website</h2>
+            <ul class="tech" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>3D animation</li></ul>
+            <p class="project-description">A portfolio website I built for an online Quran teacher, presenting their courses, guidance articles, certificates and reviews. Students can also book a free trial class from the teacher&rsquo;s weekly schedule in their own time zone and confirm it over WhatsApp or email. (Demo content.)</p>
+            <div class="links">
+              <a href="https://github.com/sidra-react/quran-teacher" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-image-container">
-            <img src="quran-teacher.jpg" alt="Quran Teacher &ndash; Booking Website screenshot" class="project-image" loading="lazy">
+      <li class="project" data-cats="apps ai" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="readme-doctor.jpg" alt="README Doctor &ndash; Claude Skill screenshot" loading="lazy">
           </div>
-          <div class="project-info">
-            <h2 class="project-title">Quran Teacher &ndash; Booking Website</h2>
-            <p class="project-tech">Technologies: HTML, CSS, JavaScript, 3D animation</p>
-            <p class="project-description">A website for an online Quran teacher with courses, guidance articles, certificates and reviews. Students can book a free trial class from the teacher&rsquo;s weekly schedule in their own time zone and confirm it over WhatsApp or email. (Demo content.)</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/quran-teacher" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-image-container">
-            <img src="readme-doctor.jpg" alt="README Doctor &ndash; Claude Skill screenshot" class="project-image" loading="lazy">
-          </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">07</span><span class="badge-ai">AI</span></p>
             <h2 class="project-title">README Doctor &ndash; Claude Skill</h2>
-            <p class="project-tech">Technologies: Python, Claude Code skill</p>
+            <ul class="tech" aria-label="Technologies"><li>Python</li><li>Claude Code skill</li></ul>
             <p class="project-description">A tool that scores a GitHub README out of 100 against 11 checks and tells you exactly what to fix. It is a single Python file with no dependencies, can run in CI, and comes with a Claude skill that fixes the README for you.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/claude-skill-readme-doctor" target="_blank" rel="noopener" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://github.com/sidra-react/claude-skill-readme-doctor" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <!-- Mindmate Project -->
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+      <li class="project" data-cats="web ai" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="mindmate.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">08</span><span class="badge-ai">AI</span></p>
             <h2 class="project-title">Mindmate</h2>
-            <p class="project-tech">Technologies: React.js, Node.js, AI Recommendation System</p>
+            <ul class="tech" aria-label="Technologies"><li>React.js</li><li>Node.js</li><li>AI Recommendation System</li></ul>
             <p class="project-description">A mental health app that offers AI-powered recommendations and a chatbot for instant support. Users can track their mood and receive personalized content to improve their well-being. Built with my team members.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/mindmate" target="_blank" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://github.com/sidra-react/mindmate" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-       
-        <!-- News360 Project -->
-        <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="News360.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">09</span></p>
             <h2 class="project-title">News360</h2>
-            <p class="project-tech">Technologies: React.js</p>
+            <ul class="tech" aria-label="Technologies"><li>React.js</li></ul>
             <p class="project-description">A news aggregation website that provides users with the latest news articles from various sources. Features a user-friendly interface and real-time updates.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/news-app" target="_blank" class="btn btn-primary">GitHub</a>
+            <div class="links">
+              <a href="https://github.com/sidra-react/news-app" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-        </div>
+        </article>
+      </li>
 
-        <!-- Bookstore Management System -->
-<div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-  <div class="project-image-container">
-    <img src="bookstore.jpeg" alt="Bookstore Management System" class="project-image" loading="lazy">
-  </div>
-  <div class="project-info">
-    <h2 class="project-title">Bookstore Management System</h2>
-    <p class="project-tech">Technologies: Full Stack Development</p>
-    <p class="project-description">A management system for bookstores to manage inventory, sales, and customer data. Features include a user-friendly dashboard, sales analytics, and inventory tracking. Built with my team members. To see the full website, check out my LinkedIn post.</p>
-    <div class="project-links">
-      <a href="https://github.com/sidra-react/netbean-bookstore-management-system" target="_blank" class="btn btn-primary">GitHub</a>
-      <a href="https://linkedin.com/feed/update/urn:li:activity:7221249072555278336/" target="_blank" class="btn btn-secondary">LinkedIn</a>
-    </div>
-  </div>
-</div>
-          <!-- Blog Website Project -->
-          <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-            <div class="project-video-container">
-              <video class="project-video" autoplay muted loop playsinline preload="metadata">
-                <source src="blogweb.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <div class="project-info">
-              <h2 class="project-title">Blog Website</h2>
-              <p class="project-tech">Technologies: Node.js, React.js, MongoDB</p>
-              <p class="project-description">A full-stack blog website allowing users to create, read, update, and delete blog posts. Features include user authentication, comments, and a rich text editor.</p>
-              <div class="project-links">
-                <a href="https://github.com/sidra-react/blog-website" target="_blank" class="btn btn-primary">GitHub</a>
-              </div>
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="bookstore.jpeg" alt="Bookstore Management System" loading="lazy">
+          </div>
+          <div class="info">
+            <p class="meta"><span class="pnum">10</span></p>
+            <h2 class="project-title">Bookstore Management System</h2>
+            <ul class="tech" aria-label="Technologies"><li>Full Stack Development</li></ul>
+            <p class="project-description">A management system for bookstores to manage inventory, sales, and customer data. Features include a user-friendly dashboard, sales analytics, and inventory tracking. Built with my team members. To see the full website, check out my LinkedIn post.</p>
+            <div class="links">
+              <a href="https://github.com/sidra-react/netbean-bookstore-management-system" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
+              <a href="https://linkedin.com/feed/update/urn:li:activity:7221249072555278336/" target="_blank" rel="noopener" class="btn">LinkedIn <span class="arrow">&#8599;</span></a>
             </div>
           </div>
-  
-        
-         <!-- Game -->
-         <div data-aos="fade-up" data-aos-duration="1000" class="project-card">
-          <div class="project-video-container">
-            <video class="project-video" autoplay muted loop playsinline preload="metadata">
+        </article>
+      </li>
+
+      <li class="project" data-cats="web" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
+              <source src="blogweb.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="info">
+            <p class="meta"><span class="pnum">11</span></p>
+            <h2 class="project-title">Blog Website</h2>
+            <ul class="tech" aria-label="Technologies"><li>Node.js</li><li>React.js</li><li>MongoDB</li></ul>
+            <p class="project-description">A full-stack blog website allowing users to create, read, update, and delete blog posts. Features include user authentication, comments, and a rich text editor.</p>
+            <div class="links">
+              <a href="https://github.com/sidra-react/blog-website" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <li class="project" data-cats="games" data-aos="fade-up">
+        <article class="card">
+          <div class="media">
+            <div class="media-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <video class="project-video" muted loop playsinline preload="metadata">
               <source src="flappybird.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
           </div>
-          <div class="project-info">
+          <div class="info">
+            <p class="meta"><span class="pnum">12</span></p>
             <h2 class="project-title">Flight Frenzy Game</h2>
-            <p class="project-tech">Technologies: C#, Unity</p>
+            <ul class="tech" aria-label="Technologies"><li>C#</li><li>Unity</li></ul>
             <p class="project-description">An addictive side-scrolling game where you guide a small bird through a series of obstacles. With simple controls, you tap the screen to make the bird flap its wings and navigate through gaps between pipes. Built with my team members.</p>
-            <div class="project-links">
-              <a href="https://github.com/sidra-react/Flight-Frenzy-Game-unity" target="_blank" class="btn btn-primary">GitHub</a>
-                    </div>
+            <div class="links">
+              <a href="https://github.com/sidra-react/Flight-Frenzy-Game-unity" target="_blank" rel="noopener" class="btn">GitHub <span class="arrow">&#8599;</span></a>
+            </div>
           </div>
-        </div>
+        </article>
+      </li>
+    </ol>
 
-      </div>
-    </div>
-  </div>
+  </main>
 
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script>
-    AOS.init();
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var root = document.documentElement;
+      var projects = Array.prototype.slice.call(document.querySelectorAll('.project'));
+
+      // Alternate media left / right for whichever projects are showing
+      function layout() {
+        var n = 0;
+        projects.forEach(function (p) {
+          if (!p.hidden) p.classList.toggle('flip', n++ % 2 === 1);
+        });
+      }
+      layout();
+
+      if (window.AOS && !reduce) {
+        root.classList.add('reveal');
+        AOS.init({ duration: 800, easing: 'ease-out-cubic', once: false, offset: 100 });
+      } else {
+        projects.forEach(function (p) { p.removeAttribute('data-aos'); });
+      }
+
+      // Hero title: letters rise in one by one
+      var delay = 0;
+      document.querySelectorAll('.projects-title .word').forEach(function (word) {
+        var text = word.textContent;
+        word.textContent = '';
+        text.split('').forEach(function (ch) {
+          var s = document.createElement('span');
+          s.className = 'char';
+          s.setAttribute('aria-hidden', 'true');
+          s.textContent = ch;
+          s.style.animationDelay = (delay += 60) + 'ms';
+          word.appendChild(s);
+        });
+      });
+
+      // Intro line: typewriter
+      var intro = document.getElementById('intro');
+      if (intro && !reduce) {
+        var full = intro.textContent;
+        intro.setAttribute('aria-label', full);
+        intro.textContent = '';
+        intro.classList.add('typing');
+        var i = 0;
+        setTimeout(function type() {
+          intro.textContent = full.slice(0, ++i);
+          if (i < full.length) setTimeout(type, 28);
+        }, 900);
+      }
+
+      // Filters, with a count on each button
+      var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+      function matches(p, f) {
+        return f === 'all' || p.getAttribute('data-cats').split(' ').indexOf(f) !== -1;
+      }
+      filters.forEach(function (btn) {
+        var f = btn.getAttribute('data-filter');
+        var count = document.createElement('span');
+        count.className = 'count';
+        count.textContent = projects.filter(function (p) { return matches(p, f); }).length;
+        btn.appendChild(count);
+
+        btn.addEventListener('click', function () {
+          filters.forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          var shown = 0;
+          projects.forEach(function (p) {
+            var show = matches(p, f);
+            p.hidden = !show;
+            p.classList.add('aos-animate');
+            p.classList.remove('pop');
+            if (show && !reduce) {
+              void p.offsetWidth;
+              p.style.animationDelay = Math.min(shown++, 5) * 90 + 'ms';
+              p.classList.add('pop');
+            }
+          });
+          layout();
+          if (window.AOS) AOS.refresh();
+          onScroll();
+        });
+      });
+
+      // Videos play only while they are on screen
+      var videos = document.querySelectorAll('.project-video');
+      if (reduce || !('IntersectionObserver' in window)) {
+        videos.forEach(function (v) { v.controls = true; });
+      } else {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              var played = e.target.play();
+              if (played && played.catch) played.catch(function () {});
+            } else {
+              e.target.pause();
+            }
+          });
+        }, { threshold: 0.35 });
+        videos.forEach(function (v) { io.observe(v); });
+      }
+
+      // Scroll progress bar
+      var bar = document.querySelector('.scroll-progress');
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var max = root.scrollHeight - window.innerHeight;
+        bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 1) + ')';
+      }
+      function onScroll() {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      window.addEventListener('load', update);
+      update();
+
+      if (reduce) return;
+
+      // Cards: glow follows the pointer and the preview tilts towards it
+      document.querySelectorAll('.card').forEach(function (card) {
+        var media = card.querySelector('.media');
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect();
+          var x = e.clientX - r.left, y = e.clientY - r.top;
+          card.style.setProperty('--mx', x + 'px');
+          card.style.setProperty('--my', y + 'px');
+          if (e.pointerType === 'mouse') {
+            media.style.transform = 'perspective(900px) rotateY(' + ((x / r.width - 0.5) * 8) + 'deg) rotateX(' + (-(y / r.height - 0.5) * 8) + 'deg)';
+          }
+        });
+        card.addEventListener('pointerleave', function () {
+          media.style.transform = '';
+        });
+      });
+    })();
   </script>
+  <script src="fx.js"></script>
 </body>
 </html>

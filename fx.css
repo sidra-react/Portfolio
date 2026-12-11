@@ -1,0 +1,271 @@
+/* Shared motion effects for the About and Projects pages (driven by fx.js) */
+
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+/* ---------- Page fade in / out ---------- */
+body {
+  animation: page-in 0.6s ease both;
+}
+
+body.page-leave {
+  opacity: 0;
+  transform: translateY(-12px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ---------- Particle network ---------- */
+.fx-particles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- Glow that trails the mouse ---------- */
+.cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 340px;
+  height: 340px;
+  margin: -170px 0 0 -170px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(134, 239, 172, 0.2), transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  will-change: transform;
+}
+
+.cursor-glow.on {
+  opacity: 1;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Light that runs around card borders ---------- */
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: inherit;
+  background: conic-gradient(from var(--angle), transparent 0 62%, #86efac 80%, #ffffff 88%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  animation: spin-border 4s linear infinite;
+}
+
+.card:hover::after,
+.ai-grid .card::after,
+.project[data-cats~="ai"] .card::after {
+  opacity: 1;
+}
+
+.ai-grid li:nth-child(2) .card::after { animation-delay: -1s; }
+.ai-grid li:nth-child(3) .card::after { animation-delay: -2s; }
+.ai-grid li:nth-child(4) .card::after { animation-delay: -3s; }
+
+/* ---------- Scrolling ticker ---------- */
+.marquee {
+  overflow: hidden;
+  margin: 6px 0 30px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 26s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-track span {
+  display: inline-flex;
+  align-items: center;
+  padding-right: 34px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.marquee-track span::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-left: 34px;
+  background: var(--green);
+  transform: rotate(45deg);
+  box-shadow: 0 0 10px var(--green);
+}
+
+.marquee-track span:nth-child(even) {
+  color: var(--green-soft);
+}
+
+/* ---------- Icons, numbers and badges that keep moving ---------- */
+.icon {
+  animation: icon-float 3.6s ease-in-out infinite;
+}
+
+li:nth-child(2) > .card > .icon { animation-delay: -0.9s; }
+li:nth-child(3) > .card > .icon { animation-delay: -1.8s; }
+li:nth-child(4) > .card > .icon { animation-delay: -2.7s; }
+
+.section-title .num,
+.pnum {
+  animation: num-flicker 5s linear infinite;
+}
+
+.tl-dot {
+  animation: dot-beat 2.4s ease-in-out infinite;
+}
+
+.tl-item:nth-child(2) .tl-dot { animation-delay: 0.4s; }
+.tl-item:nth-child(3) .tl-dot { animation-delay: 0.8s; }
+
+/* ---------- Scan line over project previews ---------- */
+.media::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 90px;
+  background: linear-gradient(rgba(134, 239, 172, 0), rgba(134, 239, 172, 0.16) 80%, rgba(220, 255, 232, 0.55));
+  transform: translateY(-100%);
+  pointer-events: none;
+  animation: scan 5.5s ease-in-out infinite;
+}
+
+.project:nth-child(even) .media::after { animation-delay: 1.4s; }
+.project:nth-child(3n) .media::after { animation-delay: 2.8s; }
+
+/* ---------- Chips pop in one by one when their card appears ---------- */
+.reveal .project[data-aos]:not(.aos-animate) .tech li,
+.reveal .project[data-aos]:not(.aos-animate) .btn {
+  opacity: 0;
+}
+
+.reveal .project.aos-animate .tech li {
+  animation: pop-in 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  animation-delay: calc(var(--i, 0) * 70ms + 350ms);
+}
+
+.reveal .project.aos-animate .btn {
+  animation: pop-in 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  animation-delay: calc(var(--i, 0) * 110ms + 750ms);
+}
+
+.trained li {
+  animation: chip-wave 3s ease-in-out infinite;
+}
+
+.trained li:nth-child(2) { animation-delay: 0.3s; }
+.trained li:nth-child(3) { animation-delay: 0.6s; }
+.trained li:nth-child(4) { animation-delay: 0.9s; }
+
+/* ---------- Letters being decoded ---------- */
+.scrambling {
+  color: var(--green-soft);
+}
+
+/* ---------- Click ripple ---------- */
+.ripple {
+  position: fixed;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border: 2px solid var(--green-soft);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 60;
+  animation: ripple 0.6s ease-out forwards;
+}
+
+/* ---------- Keyframes ---------- */
+@keyframes page-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes spin-border {
+  to { --angle: 360deg; }
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+@keyframes icon-float {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  50% { translate: 0 -6px; rotate: 4deg; }
+}
+
+@keyframes num-flicker {
+  0%, 100% { opacity: 1; }
+  46% { opacity: 1; }
+  48% { opacity: 0.3; }
+  50% { opacity: 1; }
+  52% { opacity: 0.5; }
+  54% { opacity: 1; }
+}
+
+@keyframes dot-beat {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(134, 239, 172, 0.6); }
+  50% { box-shadow: 0 0 0 8px rgba(134, 239, 172, 0); }
+}
+
+@keyframes scan {
+  0%, 55% { transform: translateY(-100%); }
+  100% { transform: translateY(560px); }
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.5) translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes chip-wave {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+
+@keyframes ripple {
+  to { transform: scale(7); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-glow,
+  .fx-particles,
+  .ripple,
+  .media::after {
+    display: none;
+  }
+
+  .card::after {
+    animation: none !important;
+  }
+}
